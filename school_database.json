@@ -1,0 +1,58 @@
+{
+    "students": [
+        {
+            "Name": "Mahrab Khan ",
+            "ID": "S001",
+            "Age": 17,
+            "E-mail Adress": "mahrabkhan@gmail.com",
+            "Class": "12",
+            "Grades": {
+                "Physics": 88
+            },
+            "Fees paid": {
+                "January": 5000,
+                "February": "Not Paid",
+                "March": "Not Paid",
+                "April": "Not Paid",
+                "May": "Not Paid",
+                "June": "Not Paid",
+                "July": "Not Paid",
+                "August": "Not Paid",
+                "September": "Not Paid",
+                "October": "Not Paid",
+                "November": "Not Paid",
+                "December": "Not Paid"
+            }
+        }
+    ],
+    "teachers": [
+        {
+            "Name": "Dr. Sheldon Cooper",
+            "ID": "T001",
+            "Age": "27",
+            "E-mail Adress": "sheldoncooper@gmail.com",
+            "teaches": {
+                "Physics": [
+                    11
+                ],
+                "Maths": [
+                    11
+                ]
+            },
+            "salary paid": {
+                "January": 150000,
+                "February": "Not Paid",
+                "March": "Not Paid",
+                "April": "Not Paid",
+                "May": "Not Paid",
+                "June": "Not Paid",
+                "July": "Not Paid",
+                "August": "Not Paid",
+                "September": "Not Paid",
+                "October": "Not Paid",
+                "November": "Not Paid",
+                "December": "Not Paid"
+            }
+        }
+    ]
+}
